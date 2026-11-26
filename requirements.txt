@@ -1,0 +1,15 @@
+# pip install -r requirements.txt
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+torchinfo
+optuna
+kagglehub
+ipykernel
+ipywidgets
+seaborn
+torch
+torchvision
