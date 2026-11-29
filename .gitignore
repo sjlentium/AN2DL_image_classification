@@ -1,0 +1,4 @@
+*.pt
+*.csv
+models/
+__pycache__/
