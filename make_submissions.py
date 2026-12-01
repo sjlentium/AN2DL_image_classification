@@ -67,7 +67,7 @@ def crop_size(name):
     return int(match.group(1)) if match else None
 
 
-# ----- Architectures, as defined in AN2DL_Challenge_Lab8_GPU.ipynb -----
+# ----- Architectures, as defined in 02_lab8_full_res_cv.ipynb -----
 class FeedForwardClassifier(nn.Module):
     def __init__(self, input_shape, hidden_size, num_classes, dropout_rate=0.0):
         super().__init__()
